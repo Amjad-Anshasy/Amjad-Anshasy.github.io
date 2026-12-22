@@ -3,186 +3,307 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amjad Anshasy | IT Support and Project Coordination</title>
-<meta name="description" content="Computer Science graduate from the University of Sharjah, looking for IT Support, IT Operations and Project or Business Coordination roles in the UAE.">
+<meta name="theme-color" content="#08090d">
+<meta name="color-scheme" content="dark">
+<title>Amjad Anshasy | Computer Science Graduate</title>
+<meta name="description" content="Amjad Anshasy, Computer Science graduate from the University of Sharjah, looking for IT Support, IT Operations and Project or Business Coordination roles in the UAE.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef1f0;--ink:#13202b;--muted:#566370;--grid:#d5dcdb;--bar:#2340c8;--bar-ink:#fff;--soft:#c9d3f5;--go:#1b8a5a;--surface:#fff;--focus:#13202b}
-@media (prefers-color-scheme:dark){:root{--bg:#0f161c;--ink:#e8edf1;--muted:#9aa7b3;--grid:#25313b;--bar:#6f89ff;--bar-ink:#0f161c;--soft:#25306b;--go:#46c98d;--surface:#16202a;--focus:#e8edf1}}
+:root{--bg:#08090d;--s:#11131b;--ink:#eceff4;--mut:#8f96a6;--v:#8b6cff;--c:#22d3ee;--line:#ffffff1c}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Hanken Grotesk",system-ui,sans-serif}
-a{color:var(--bar);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-main{max-width:64rem;margin:0 auto;padding:4rem 1.5rem 3rem}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0;line-height:1.05}
-h1{font-size:clamp(3rem,11vw,6.5rem);font-weight:800;letter-spacing:-.035em}
-h2{font-size:1.9rem;font-weight:800;letter-spacing:-.02em;margin-bottom:1.5rem}
-h3{font-size:1.3rem;font-weight:600}
-.status{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 1.5rem;padding:.35rem .9rem;border:1.5px solid var(--ink);border-radius:99px;font-weight:600;font-size:.95rem}
-.status i{width:.7rem;height:.7rem;border-radius:50%;background:var(--go)}
-.lead{font-size:1.3rem;max-width:38rem;margin:1.5rem 0}
-.contact{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;list-style:none;margin:0;padding:0}
-.plan{margin-top:3.5rem}
-.plan p.hint{color:var(--muted);margin:-.75rem 0 1.25rem}
-.scroll{overflow-x:auto;padding-bottom:.5rem}
-.gantt{position:relative;min-width:46rem}
-.axis,.row{display:grid;grid-template-columns:10.5rem 1fr;align-items:center}
-.axis{color:var(--muted);font-size:.85rem;font-weight:600;height:1.6rem}
-.years{position:relative;height:100%}
-.years span{position:absolute;top:0;transform:translateX(4px)}
-.row{height:2.9rem;border-top:1px solid var(--grid)}
-.lbl{font-weight:600;font-size:.95rem;padding-right:.75rem;line-height:1.2}
-.track{position:relative;height:100%}
-.grid{position:absolute;left:10.5rem;right:0;top:0;bottom:0;pointer-events:none}
-.grid i{position:absolute;top:0;bottom:0;border-left:1px dashed var(--grid)}
-.grid .today{border-left:2px solid var(--go)}
-.grid .today b{position:absolute;top:-.1rem;left:6px;color:var(--go);font-size:.8rem}
-.bar{position:absolute;top:.5rem;height:1.9rem;min-width:.9rem;border:0;border-radius:4px;background:var(--bar);color:var(--bar-ink);cursor:pointer;font:600 .8rem "Hanken Grotesk",sans-serif;text-align:left;padding:0 .5rem;white-space:nowrap;overflow:hidden}
-.bar.ongoing{background:linear-gradient(90deg,var(--bar) 70%,var(--soft))}
-.bar.open{background:transparent;color:var(--go);border:2px dashed var(--go)}
-.bar.mile{width:1.1rem!important;min-width:1.1rem;height:1.1rem;top:.9rem;padding:0;transform:rotate(45deg);border-radius:2px}
-.bar[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
-.detail{margin-top:1.25rem;padding:1.25rem 1.5rem;background:var(--surface);border-left:6px solid var(--bar)}
-.detail h3{margin-bottom:.25rem}
-.detail .when{color:var(--muted);margin:0 0 .6rem}
-.detail ul{margin:.5rem 0 0;padding-left:1.2rem}
-.detail a{font-weight:600}
-section.block{margin-top:5rem}
-.wp{display:grid;grid-template-columns:12rem 1fr;gap:1rem 2rem;padding:1.75rem 0;border-top:2px solid var(--ink)}
-.wp .meta{color:var(--muted);font-size:.95rem}
-.wp .meta b{display:block;color:var(--ink);font-size:1rem}
-.wp dl{display:grid;grid-template-columns:6rem 1fr;gap:.4rem 1rem;margin:1rem 0 0}
-.wp dt{color:var(--muted);font-weight:600}.wp dd{margin:0}
-.links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
-.btn{padding:.55rem 1.1rem;background:var(--bar);color:var(--bar-ink);text-decoration:none;font-weight:600;border-radius:4px}
-.btn.alt{background:transparent;color:var(--bar);border:1.5px solid var(--bar)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
-ul.plain{margin:.4rem 0 0;padding-left:1.2rem}ul.plain li+li{margin-top:.3rem}
-.role+.role{margin-top:1.5rem}.role .when{color:var(--muted);margin:.15rem 0 .4rem}
-footer{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--grid);color:var(--muted);font-size:.95rem}
-@media (max-width:44rem){.wp,.two{grid-template-columns:1fr}.wp dl{grid-template-columns:1fr;gap:0}.wp dd{margin-bottom:.6rem}}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "Hanken Grotesk",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(40rem 30rem at 95% 0%,#8b6cff22,transparent 70%),radial-gradient(36rem 28rem at 0% 100%,#22d3ee18,transparent 70%)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;margin:0;line-height:1.02}
+.wrap{width:min(72rem,100% - 3rem);margin:0 auto}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;background:#08090dcc;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:3.5rem;gap:1rem}
+nav b{font:800 1.05rem Syne,sans-serif}
+nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0;font-size:.92rem;color:var(--mut)}
+nav a{text-decoration:none}nav ul a:hover{color:var(--ink)}
+#top{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%}
+#top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:9rem;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero{position:relative;z-index:2;padding:8rem 0 5.5rem;pointer-events:none}
+.hero a{pointer-events:auto}
+.hello{font:500 .95rem "JetBrains Mono",monospace;color:var(--c);margin:0 0 1.25rem}
+h1{font-size:clamp(2.9rem,10vw,8rem);font-weight:800;letter-spacing:-.04em}
+.role{font:600 clamp(1.1rem,2.4vw,1.6rem) Syne,sans-serif;margin:1.5rem 0 .75rem}
+.intro{max-width:36rem;color:#c4c9d4;margin:0 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{display:inline-block;padding:.8rem 1.5rem;font-weight:600;text-decoration:none;border-radius:2px}
+.btn.p{background:linear-gradient(110deg,var(--v),var(--c));color:#08090d}
+.btn.g{border:1px solid #ffffff40}.btn.g:hover{border-color:var(--c);color:var(--c)}
+.cap{position:absolute;right:1.5rem;bottom:1.5rem;z-index:2;max-width:15rem;font:500 .75rem/1.5 "JetBrains Mono",monospace;color:var(--mut);text-align:right}
+section.sec{padding:7rem 0;border-top:1px solid var(--line)}
+.idx{font:500 .85rem "JetBrains Mono",monospace;color:var(--v);margin:0 0 1rem}
+h2{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:800;letter-spacing:-.03em;margin-bottom:3rem;max-width:46rem}
+.about{display:grid;grid-template-columns:7fr 4fr;gap:4rem;align-items:start}
+.about p.big{font:600 clamp(1.3rem,2.6vw,1.9rem)/1.4 Syne,sans-serif;margin:0}
+.read{margin:0;border-top:1px solid var(--line)}
+.read div{display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.read dt{color:var(--mut)}.read dd{margin:0}
+.sk{border-top:1px solid var(--line)}
+.sk div{display:grid;grid-template-columns:13rem 1fr;gap:1rem 2rem;padding:1.6rem 0;border-bottom:1px solid var(--line);transition:background .2s}
+.sk div:hover{background:linear-gradient(90deg,#8b6cff14,transparent)}
+.sk dt{font:600 1.25rem Syne,sans-serif}
+.sk dd{margin:0;display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:#c4c9d4}
+.sk dd span::before{content:"";display:inline-block;width:.4rem;height:.4rem;margin-right:.55rem;background:var(--c);border-radius:50%;opacity:.7}
+.leg{display:flex;gap:2rem;flex-wrap:wrap;color:var(--mut);margin:-1.5rem 0 2.5rem;font-size:.95rem}
+.leg i,.node i{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;margin-right:.5rem;vertical-align:-.05rem}
+.leg .h,.node .h{background:var(--c)}.leg .e,.node .e{border:2px solid var(--v)}
+.tl{position:relative;margin:0 0 0 .4rem;padding-left:2.5rem;border-left:1px solid var(--line)}
+.node{position:relative;padding:0 0 2.5rem}
+.node::before{content:"";position:absolute;left:-2.95rem;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--c);box-shadow:0 0 16px var(--c)}
+.node h3 i{display:none}
+.node.hd::before{background:var(--ink);box-shadow:none}
+.node.ex::before{background:var(--bg);border:2px solid var(--v);box-shadow:0 0 16px var(--v)}
+.node h3{font-size:1.5rem}.node .w{color:var(--mut);margin:.3rem 0 .8rem}
+.node ul{margin:0;padding-left:1.1rem;color:#c4c9d4}.node li+li{margin-top:.4rem}
+.panel{--mx:-300px;--my:-300px;border:1px solid transparent;border-radius:4px;background:linear-gradient(var(--s),var(--s)) padding-box,radial-gradient(280px circle at var(--mx) var(--my),var(--v),#22d3ee66 45%,#ffffff1f 75%) border-box;padding:2rem}
+.pj{display:grid;grid-template-columns:repeat(6,1fr);gap:1.25rem}
+.pj .a{grid-column:1/-1;padding:2.75rem}.pj .b{grid-column:span 3}.pj .c{grid-column:1/-1}
+.pj h3{font-size:clamp(1.5rem,3vw,2.4rem);margin:.4rem 0 1rem}
+.pj .a h3{font-size:clamp(1.9rem,4.5vw,3.4rem)}
+.tag{font:500 .78rem "JetBrains Mono",monospace;color:var(--c)}
+.pj p{color:#c4c9d4;max-width:44rem}
+.facts{display:grid;grid-template-columns:6rem 1fr;gap:.5rem 1rem;margin:1.25rem 0 0}
+.facts dt{color:var(--mut)}.facts dd{margin:0}
+.lk{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.5rem}
+.lk a{color:var(--c);font-weight:600;text-underline-offset:4px}
+.edu{display:grid;grid-template-columns:7fr 4fr;gap:4rem}
+.edu .u{font:800 clamp(1.8rem,4.5vw,3.2rem)/1.05 Syne,sans-serif;margin:0 0 .75rem}
+.edu .m{color:var(--mut);margin:0}
+.edu ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.edu li{padding:.9rem 0;border-bottom:1px solid var(--line)}
+.ct a.mail{display:inline-block;font:800 clamp(1.5rem,5.2vw,4rem)/1.1 Syne,sans-serif;text-decoration:none;border-bottom:3px solid var(--v);padding-bottom:.4rem;word-break:break-all}
+.ct a.mail:hover{border-color:var(--c)}
+.ct .row{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin-top:2.5rem}
+.ct .row a{color:var(--mut);text-underline-offset:4px}.ct .row a:hover{color:var(--c)}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+@media (max-width:50rem){
+nav b{display:none}nav ul{gap:1rem;font-size:.85rem;overflow-x:auto}
+.about,.edu{grid-template-columns:1fr;gap:2.5rem}
+.sk div{grid-template-columns:1fr}
+.pj .b{grid-column:1/-1}.pj .a{padding:1.75rem}
+.cap{display:none}.hero{padding-bottom:4rem}
+section.sec{padding:5rem 0}
+}
 </style>
 </head>
 <body>
-<main>
-<header>
-<p class="status"><i></i>Status: available to start</p>
+<nav><div class="wrap"><b>Amjad Anshasy</b><ul>
+<li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header id="top">
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap hero">
+<p class="hello">Hello, world. I'm</p>
 <h1>Amjad<br>Anshasy</h1>
-<p class="lead">Computer Science graduate from the University of Sharjah, looking for IT Support, IT Operations and Project or Business Coordination roles in the UAE.</p>
-<ul class="contact">
-<li><a href="mailto:amjadaahed7@gmail.com">amjadaahed7@gmail.com</a></li>
-<li><a href="https://linkedin.com/in/amjad-anshasy">LinkedIn</a></li>
-<li><a href="https://github.com/Amjad-Anshasy">GitHub</a></li>
-<li>Ajman, UAE</li>
-</ul>
+<p class="role">Computer Science Graduate</p>
+<p class="intro">I like organized systems and the people who keep them running. I'm looking for my first role in IT support, IT operations, or project and business coordination.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn g" href="#contact">Contact me</a></div>
+</div>
+<p class="cap">Live Dijkstra shortest path on a random graph. Click anywhere to set a new destination.</p>
 </header>
 
-<section class="plan" aria-labelledby="plan-h">
-<h2 id="plan-h">My plan so far</h2>
-<p class="hint">I like to see work laid out on a timeline, so here is mine. Select any bar for details.</p>
-<div class="scroll"><div class="gantt" id="gantt"></div></div>
-<div class="detail" id="detail" aria-live="polite"></div>
-</section>
+<main>
+<section class="sec" id="about"><div class="wrap">
+<p class="idx rv">01 — About me</p>
+<h2 class="rv">Technology, organized.</h2>
+<div class="about">
+<p class="big rv">I studied Computer Science at the University of Sharjah and graduated in December 2026. I'm most at home where technology meets organization: coordinating work, documenting how things run, and solving problems as part of a team. In university projects I usually end up leading the team.</p>
+<dl class="read rv">
+<div><dt>Focus</dt><dd>IT support and operations, project and business coordination, reporting</dd></div>
+<div><dt>Based in</dt><dd>Ajman, UAE</dd></div>
+<div><dt>Languages</dt><dd>Arabic (native), English (proficient)</dd></div>
+<div><dt>Status</dt><dd>Available to start now</dd></div>
+</dl>
+</div>
+</div></section>
 
-<section class="block" id="projects" aria-labelledby="p-h">
-<h2 id="p-h">Projects</h2>
+<section class="sec" id="skills"><div class="wrap">
+<p class="idx rv">02 — Skills and technologies</p>
+<h2 class="rv">What I work with.</h2>
+<dl class="sk rv">
+<div><dt>Coordination</dt><dd><span>Project coordination</span><span>Requirements analysis</span><span>Process documentation</span><span>Research</span></dd></div>
+<div><dt>Data</dt><dd><span>Data analysis</span><span>Reporting and dashboards</span><span>Data preprocessing</span><span>Excel</span><span>Machine learning (coursework)</span></dd></div>
+<div><dt>IT support</dt><dd><span>Service requests and incidents</span><span>Windows PC configuration</span><span>Domain joining and VPN setup</span><span>Endpoint security basics</span></dd></div>
+<div><dt>Computing</dt><dd><span>C++</span><span>Java</span><span>Assembly (coursework)</span><span>Algorithm design</span><span>OOP</span><span>Unity</span><span>Autodesk 3ds Max</span><span>VS Code</span><span>Jupyter Notebooks</span></dd></div>
+</dl>
+</div></section>
 
-<article class="wp">
-<div class="meta"><b>Delivered</b>Senior project<br>Jan to Dec 2025<br>Team of 3</div>
-<div>
+<section class="sec" id="experience"><div class="wrap">
+<p class="idx rv">03 — Experience</p>
+<h2 class="rv">Inside a bank's IT department.</h2>
+<p class="leg rv"><span><i class="h"></i>Did it myself, under supervision</span><span><i class="e"></i>Observed or was introduced to</span></p>
+<div class="tl rv">
+<div class="node hd"><h3>IT Department Intern, Ajman Bank</h3><p class="w">June to July 2026, 8 weeks, 212 hours</p></div>
+<div class="node"><h3><i class="h"></i>Service Desk and desktop support</h3><ul>
+<li>Handled service requests and incidents with the Service Desk team.</li>
+<li>Configured laptops and PCs: Windows updates, domain joining, VPN, authentication and endpoint security.</li></ul></div>
+<div class="node"><h3><i class="h"></i>Reporting data</h3><ul><li>Helped check and prepare data for reports.</li></ul></div>
+<div class="node ex"><h3><i class="e"></i>Database management</h3><ul><li>Observed database monitoring, backup and disaster recovery, and was introduced to the Data Warehouse and ETL process.</li></ul></div>
+<div class="node ex"><h3><i class="e"></i>IT security operations</h3><ul><li>Introduced to email security and data loss prevention.</li></ul></div>
+<div class="node ex"><h3><i class="e"></i>Banking IT systems and project management</h3><ul><li>Introduced to the bank's trade finance system and how its IT projects are run.</li></ul></div>
+<div class="node"><h3>Also</h3><ul><li>Member, ACM Club, October 2024 to December 2026. Helped organize workshops and events, and mentored peers in competitive programming.</li><li>Student Guide, University of Sharjah, September 2023 to December 2026. Helped new students with course registration and campus guidance.</li></ul></div>
+</div>
+</div></section>
+
+<section class="sec" id="projects"><div class="wrap">
+<p class="idx rv">04 — Featured projects</p>
+<h2 class="rv">Things I built with a team.</h2>
+<div class="pj">
+<article class="panel a rv">
+<span class="tag">Senior project, Jan to Dec 2025, team of 3</span>
 <h3>GUI for Robotic Path Planning</h3>
 <p>An interactive simulator that compares four path-planning algorithms (A*, Dijkstra, DFS and a Genetic Algorithm) on 2D maps. When obstacles appear, the planner recalculates the route live. It also simulates a group of agents guided to a target by a shepherd.</p>
-<dl>
-<dt>My role</dt><dd>Team lead. I wrote the full project report, developed the Genetic Algorithm and worked on parts of the shepherding logic.</dd>
-<dt>Tools</dt><dd>Python, Tkinter, NumPy, OpenCV. Python was outside my coursework, so I used AI tools to help write the code.</dd>
-<dt>Result</dt><dd>A working simulator and a final report comparing the algorithms by search behavior, path and execution time.</dd>
-</dl>
-<div class="links">
-<a class="btn" href="https://github.com/Amjad-Anshasy/GUI-for-Robotic-Path-Planning">View on GitHub</a>
-<a class="btn alt" href="https://github.com/Amjad-Anshasy/GUI-for-Robotic-Path-Planning/blob/main/Senior%20Project%20Final%20Report.docx">Final report</a>
-</div>
-</div>
+<dl class="facts"><dt>My role</dt><dd>Team lead. I wrote the full project report, developed the Genetic Algorithm and worked on parts of the shepherding logic.</dd><dt>Tools</dt><dd>Python, Tkinter, NumPy, OpenCV</dd></dl>
+<div class="lk"><a href="https://github.com/Amjad-Anshasy/GUI-for-Robotic-Path-Planning">Source on GitHub</a><a href="https://github.com/Amjad-Anshasy/GUI-for-Robotic-Path-Planning/blob/main/Senior%20Project%20Final%20Report.docx">Final report</a></div>
 </article>
-
-<article class="wp">
-<div class="meta"><b>Delivered</b>Software Engineering course<br>Report dated Jan 2026<br>Team of 6</div>
-<div>
-<h3>Heritage Storytelling and Interactive Timeline Application</h3>
-<p>A team project to plan and build an application that presents heritage stories through an interactive timeline. The team delivered a working app and a two-phase project report.</p>
-</div>
+<article class="panel b rv">
+<span class="tag">Machine Learning course, Sep to Dec 2024</span>
+<h3>Heart Disease Prediction</h3>
+<p>A machine learning system that predicts heart disease, built for the Machine Learning course. It reached 85% accuracy.</p>
 </article>
-</section>
-
-<section class="block two">
-<div id="experience">
-<h2>Experience</h2>
-<div class="role"><h3>IT Department Intern, Ajman Bank</h3><p class="when">June to July 2026, 212 hours</p>
-<ul class="plain"><li>Worked with the Service Desk team on service requests and incidents.</li><li>Configured laptops and PCs: Windows updates, domain joining, VPN, authentication and endpoint security.</li><li>Helped check and prepare data for reports.</li></ul></div>
-<div class="role"><h3>Member, ACM Club</h3><p class="when">October 2024 to present</p>
-<ul class="plain"><li>Helped organize workshops and events, and mentored peers in competitive programming.</li></ul></div>
-<div class="role"><h3>Student Guide, University of Sharjah</h3><p class="when">September 2023 to present</p>
-<ul class="plain"><li>Helped new students with course registration and campus guidance.</li></ul></div>
+<article class="panel b rv">
+<span class="tag">Software Engineering course, team of 6</span>
+<h3>Heritage Storytelling</h3>
+<p>An application that presents heritage stories through an interactive timeline. The team delivered a working app and a two-phase project report, dated January 2026.</p>
+</article>
 </div>
-<div>
-<h2>Skills</h2>
-<ul class="plain">
-<li>Project coordination, requirements analysis, process documentation</li>
-<li>Data analysis, reporting and dashboards</li>
-<li>Windows device setup, service requests and incident handling</li>
-<li>Excel, Word, PowerPoint</li>
-<li>Arabic (native), English (proficient)</li>
-</ul>
-<h2 style="margin-top:2.5rem">Certificates</h2>
-<ul class="plain">
-<li>IBM SkillsBuild: Project Management Fundamentals</li>
-<li>IBM SkillsBuild: Data Fundamentals</li>
-<li>One Million Prompters Initiative, Dubai Future Foundation</li>
-</ul>
-</div>
-</section>
+</div></section>
 
-<footer>Project descriptions are based on my own university work. Contact: <a href="mailto:amjadaahed7@gmail.com">amjadaahed7@gmail.com</a></footer>
+<section class="sec" id="education"><div class="wrap">
+<p class="idx rv">05 — Education</p>
+<div class="edu">
+<div class="rv"><p class="u">University of Sharjah</p><p class="u" style="color:var(--c)">Computer Science</p><p class="m">College of Computing and Informatics, September 2022 to December 2026</p></div>
+<ul class="rv"><li>IBM SkillsBuild: Project Management Fundamentals</li><li>IBM SkillsBuild: Data Fundamentals</li><li>One Million Prompters Initiative, Dubai Future Foundation</li></ul>
+</div>
+</div></section>
+
+<section class="sec ct" id="contact"><div class="wrap">
+<p class="idx rv">06 — Contact</p>
+<h2 class="rv">Let's talk.</h2>
+<a class="mail rv" href="mailto:amjadaahed7@gmail.com">amjadaahed7@gmail.com</a>
+<div class="row rv"><a href="tel:+971562563858">+971 56 256 3858</a><a href="https://linkedin.com/in/amjad-anshasy">LinkedIn</a><a href="https://github.com/Amjad-Anshasy">GitHub</a></div>
+</div></section>
 </main>
+<footer><div class="wrap">Amjad Anshasy. Project descriptions are based on my own university work.</div></footer>
 
 <script>
 (function(){
-var START=[2022,9],TOTAL=55;
-function mi(y,m){return(y-START[0])*12+(m-START[1])}
-var items=[
-{l:"Degree",t:"Computer Science, University of Sharjah",s:[2022,9],e:[2026,12],k:"",h:"Computer Science, University of Sharjah",w:"Sep 2022 to Dec 2026",d:["College of Computing and Informatics.","Completed in December 2026."]},
-{l:"Student Guide",t:"Student Guide",s:[2023,9],e:[2026,12],k:"ongoing",h:"Student Guide, University of Sharjah",w:"Sep 2023 to present",d:["Helped new students with course registration and campus guidance."]},
-{l:"ACM Club",t:"ACM Club",s:[2024,10],e:[2026,12],k:"ongoing",h:"Member, ACM Club",w:"Oct 2024 to present",d:["Helped organize workshops and events.","Mentored peers in competitive programming."]},
-{l:"Senior project",t:"Senior project",s:[2025,1],e:[2025,12],k:"",h:"GUI for Robotic Path Planning",w:"Jan to Dec 2025, team of 3",d:["I led the team and wrote the full project report.","I developed the Genetic Algorithm and worked on parts of the shepherding logic."],a:"#projects"},
-{l:"Heritage app",t:"Heritage report",s:[2026,1],e:[2026,1],k:"mile",h:"Heritage Storytelling application",w:"Report dated January 2026, team of 6",d:["Delivered a working app and a two-phase project report for the Software Engineering course."],a:"#projects"},
-{l:"Internship",t:"Ajman Bank",s:[2026,6],e:[2026,7],k:"",h:"IT Department Intern, Ajman Bank",w:"Jun to Jul 2026, 212 hours",d:["Worked with the Service Desk team on service requests and incidents.","Configured laptops and PCs: Windows updates, domain joining, VPN, authentication, endpoint security.","Helped check and prepare data for reports."],a:"#experience"},
-{l:"Next step",t:"Open to work",s:[2026,12],e:[2027,3],k:"open",h:"Looking for my first role",w:"From December 2026",d:["IT Support, IT Operations, Project Coordination, Business Analysis or Reporting roles.","Email me at amjadaahed7@gmail.com."]}
-];
-var g=document.getElementById("gantt"),det=document.getElementById("detail");
-var h='<div class="axis"><div></div><div class="years">';
-for(var y=2023;y<=2027;y++){h+='<span style="left:'+(mi(y,1)/TOTAL*100)+'%">'+y+'</span>'}
-h+='</div></div>';
-items.forEach(function(it,i){
-var s=mi(it.s[0],it.s[1]),e=mi(it.e[0],it.e[1])+1;
-h+='<div class="row"><div class="lbl">'+it.l+'</div><div class="track"><button class="bar '+it.k+'" data-i="'+i+'" aria-pressed="false" style="left:'+(s/TOTAL*100)+'%;width:'+((e-s)/TOTAL*100)+'%" aria-label="'+it.h+', '+it.w+'">'+(it.k==="mile"?"":it.t)+'</button></div></div>';
-});
-h+='<div class="grid">';
-for(var y2=2023;y2<=2027;y2++){h+='<i style="left:'+(mi(y2,1)/TOTAL*100)+'%"></i>'}
-var n=new Date(),tm=(n.getFullYear()-START[0])*12+(n.getMonth()+1-START[1])+n.getDate()/31;
-if(tm>0&&tm<TOTAL){h+='<i class="today" style="left:'+(tm/TOTAL*100)+'%"><b>today</b></i>'}
-h+='</div>';
-g.innerHTML=h;
-function show(i){
-var it=items[i],x='<h3>'+it.h+'</h3><p class="when">'+it.w+'</p><ul>';
-it.d.forEach(function(t){x+='<li>'+t+'</li>'});
-x+='</ul>';
-if(it.a){x+='<p><a href="'+it.a+'">See the full entry</a></p>'}
-det.innerHTML=x;det.style.borderLeftColor=it.k==="open"?"var(--go)":"var(--bar)";
-g.querySelectorAll(".bar").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-i")==i?"true":"false")});
+document.documentElement.classList.add("js");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+document.querySelectorAll(".panel").forEach(function(p){p.addEventListener("pointermove",function(e){var r=p.getBoundingClientRect();p.style.setProperty("--mx",(e.clientX-r.left)+"px");p.style.setProperty("--my",(e.clientY-r.top)+"px")});p.addEventListener("pointerleave",function(){p.style.setProperty("--mx","-300px");p.style.setProperty("--my","-300px")})});
+
+var cv=document.getElementById("net"),hero=document.getElementById("top"),cx=cv.getContext("2d");
+var RM=matchMedia("(prefers-reduced-motion:reduce)").matches,D=Math.min(devicePixelRatio||1,2);
+var W=0,H=0,N=[],A=[],mx=-999,my=-999,P=null,vis=true,raf=0,SPEED=420;
+function dist(a,b){return Math.hypot(N[a].x-N[b].x,N[a].y-N[b].y)}
+function dijkstra(s,t){
+var n=N.length,d=[],pr=[],dn=[],i;
+for(i=0;i<n;i++){d[i]=Infinity;pr[i]=-1;dn[i]=false}
+d[s]=0;
+for(;;){
+var u=-1,b=Infinity;
+for(i=0;i<n;i++){if(!dn[i]&&d[i]<b){b=d[i];u=i}}
+if(u<0||u===t)break;
+dn[u]=true;
+A[u].forEach(function(v){var w=d[u]+dist(u,v);if(w<d[v]){d[v]=w;pr[v]=u}});
 }
-g.addEventListener("click",function(ev){var b=ev.target.closest(".bar");if(b){show(+b.getAttribute("data-i"))}});
-show(6);
+if(d[t]===Infinity)return null;
+var p=[],c=t;while(c!==-1){p.unshift(c);c=pr[c]}
+return p;
+}
+function start(s,t){
+var p=dijkstra(s,t);if(!p||p.length<3)return false;
+var cum=[0];for(var i=1;i<p.length;i++){cum.push(cum[i-1]+dist(p[i-1],p[i]))}
+P={p:p,cum:cum,total:cum[cum.length-1],t0:performance.now(),s:s,t:t};return true;
+}
+function pickRandom(){
+for(var k=0;k<25;k++){
+var s=P?P.t:Math.floor(Math.random()*N.length),t=Math.floor(Math.random()*N.length);
+if(s!==t&&dist(s,t)>Math.min(W,H)*.4&&start(s,t))return;
+if(P&&k>12)P=null;
+}
+}
+function build(){
+var r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*D;cv.height=H*D;cx.setTransform(D,0,0,D,0,0);
+var n=Math.min(120,Math.max(30,Math.round(W*H/14000)));N=[];
+for(var i=0;i<n;i++)N.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.14,vy:(Math.random()-.5)*.14});
+A=N.map(function(){return[]});
+N.forEach(function(a,i){
+N.map(function(b,j){return[j,(a.x-b.x)*(a.x-b.x)+(a.y-b.y)*(a.y-b.y)]}).filter(function(o){return o[0]!==i}).sort(function(p,q){return p[1]-q[1]}).slice(0,3).forEach(function(o){
+if(A[i].indexOf(o[0])<0)A[i].push(o[0]);
+if(A[o[0]].indexOf(i)<0)A[o[0]].push(i);
+});
+});
+P=null;pickRandom();
+}
+function draw(now){
+cx.clearRect(0,0,W,H);
+if(!RM){N.forEach(function(n){n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>W)n.vx*=-1;if(n.y<0||n.y>H)n.vy*=-1})}
+var i,j;
+cx.lineWidth=1;
+for(i=0;i<N.length;i++){
+A[i].forEach(function(j){
+if(j<i)return;
+var a=N[i],b=N[j],m=Math.hypot((a.x+b.x)/2-mx,(a.y+b.y)/2-my);
+cx.strokeStyle=m<170?"rgba(34,211,238,"+(.12+.4*(1-m/170))+")":"rgba(150,160,220,.11)";
+cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();
+});
+}
+for(i=0;i<N.length;i++){
+var n=N[i],m=Math.hypot(n.x-mx,n.y-my),near=m<170;
+cx.fillStyle=near?"#22d3ee":"rgba(160,140,255,.6)";
+cx.beginPath();cx.arc(n.x,n.y,near?2.8:1.8,0,6.283);cx.fill();
+}
+if(P){
+var el=(now-P.t0)/1000,head=RM?P.total:Math.min(P.total,el*SPEED),hold=P.total/SPEED+2.4,alpha=el>hold-.7?Math.max(0,(hold-el)/.7):1;
+cx.save();cx.globalAlpha=alpha;cx.strokeStyle="#22d3ee";cx.lineWidth=2.5;cx.shadowColor="#22d3ee";cx.shadowBlur=14;cx.lineJoin="round";
+cx.beginPath();cx.moveTo(N[P.p[0]].x,N[P.p[0]].y);
+var hx=N[P.p[0]].x,hy=N[P.p[0]].y;
+for(i=1;i<P.p.length;i++){
+var a=N[P.p[i-1]],b=N[P.p[i]];
+if(P.cum[i]<=head){cx.lineTo(b.x,b.y);hx=b.x;hy=b.y}
+else{var f=(head-P.cum[i-1])/(P.cum[i]-P.cum[i-1]);if(f>0){hx=a.x+(b.x-a.x)*f;hy=a.y+(b.y-a.y)*f;cx.lineTo(hx,hy)}break}
+}
+cx.stroke();
+cx.fillStyle="#fff";cx.beginPath();cx.arc(hx,hy,4,0,6.283);cx.fill();
+var s=N[P.s],t=N[P.t];
+cx.shadowBlur=0;cx.lineWidth=2;
+cx.strokeStyle="#8b6cff";cx.beginPath();cx.arc(s.x,s.y,9,0,6.283);cx.stroke();
+cx.strokeStyle="#22d3ee";cx.beginPath();cx.arc(t.x,t.y,9+(head>=P.total?3*Math.sin(el*5):0),0,6.283);cx.stroke();
+cx.restore();
+if(!RM&&el>hold)pickRandom();
+}
+}
+function loop(now){draw(now);if(vis&&!RM)raf=requestAnimationFrame(loop)}
+function run(){cancelAnimationFrame(raf);if(RM){draw(performance.now())}else{raf=requestAnimationFrame(loop)}}
+hero.addEventListener("pointermove",function(e){var r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+hero.addEventListener("pointerleave",function(){mx=-999;my=-999});
+hero.addEventListener("click",function(e){
+if(e.target.closest("a"))return;
+var r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,best=0,bd=Infinity;
+N.forEach(function(n,i){var d=Math.hypot(n.x-x,n.y-y);if(d<bd){bd=d;best=i}});
+var s=P?P.t:Math.floor(Math.random()*N.length);
+if(s!==best)start(s,best);
+if(RM)draw(performance.now());
+});
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)run()}).observe(hero);
+var lw=0;
+addEventListener("resize",function(){if(Math.abs(innerWidth-lw)<2)return;lw=innerWidth;clearTimeout(window.__rz);window.__rz=setTimeout(function(){build();run()},200)});
+lw=innerWidth;build();run();
 })();
 </script>
 </body>
