@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amjad Anshasy | IT Support and Project Coordination</title>
+<meta name="description" content="Computer Science graduate from the University of Sharjah, looking for IT Support, IT Operations and Project or Business Coordination roles in the UAE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f0;--ink:#13202b;--muted:#566370;--grid:#d5dcdb;--bar:#2340c8;--bar-ink:#fff;--soft:#c9d3f5;--go:#1b8a5a;--surface:#fff;--focus:#13202b}
+@media (prefers-color-scheme:dark){:root{--bg:#0f161c;--ink:#e8edf1;--muted:#9aa7b3;--grid:#25313b;--bar:#6f89ff;--bar-ink:#0f161c;--soft:#25306b;--go:#46c98d;--surface:#16202a;--focus:#e8edf1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Hanken Grotesk",system-ui,sans-serif}
+a{color:var(--bar);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+main{max-width:64rem;margin:0 auto;padding:4rem 1.5rem 3rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0;line-height:1.05}
+h1{font-size:clamp(3rem,11vw,6.5rem);font-weight:800;letter-spacing:-.035em}
+h2{font-size:1.9rem;font-weight:800;letter-spacing:-.02em;margin-bottom:1.5rem}
+h3{font-size:1.3rem;font-weight:600}
+.status{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 1.5rem;padding:.35rem .9rem;border:1.5px solid var(--ink);border-radius:99px;font-weight:600;font-size:.95rem}
+.status i{width:.7rem;height:.7rem;border-radius:50%;background:var(--go)}
+.lead{font-size:1.3rem;max-width:38rem;margin:1.5rem 0}
+.contact{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;list-style:none;margin:0;padding:0}
+.plan{margin-top:3.5rem}
+.plan p.hint{color:var(--muted);margin:-.75rem 0 1.25rem}
+.scroll{overflow-x:auto;padding-bottom:.5rem}
+.gantt{position:relative;min-width:46rem}
+.axis,.row{display:grid;grid-template-columns:10.5rem 1fr;align-items:center}
+.axis{color:var(--muted);font-size:.85rem;font-weight:600;height:1.6rem}
+.years{position:relative;height:100%}
+.years span{position:absolute;top:0;transform:translateX(4px)}
+.row{height:2.9rem;border-top:1px solid var(--grid)}
+.lbl{font-weight:600;font-size:.95rem;padding-right:.75rem;line-height:1.2}
+.track{position:relative;height:100%}
+.grid{position:absolute;left:10.5rem;right:0;top:0;bottom:0;pointer-events:none}
+.grid i{position:absolute;top:0;bottom:0;border-left:1px dashed var(--grid)}
+.grid .today{border-left:2px solid var(--go)}
+.grid .today b{position:absolute;top:-.1rem;left:6px;color:var(--go);font-size:.8rem}
+.bar{position:absolute;top:.5rem;height:1.9rem;min-width:.9rem;border:0;border-radius:4px;background:var(--bar);color:var(--bar-ink);cursor:pointer;font:600 .8rem "Hanken Grotesk",sans-serif;text-align:left;padding:0 .5rem;white-space:nowrap;overflow:hidden}
+.bar.ongoing{background:linear-gradient(90deg,var(--bar) 70%,var(--soft))}
+.bar.open{background:transparent;color:var(--go);border:2px dashed var(--go)}
+.bar.mile{width:1.1rem!important;min-width:1.1rem;height:1.1rem;top:.9rem;padding:0;transform:rotate(45deg);border-radius:2px}
+.bar[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
+.detail{margin-top:1.25rem;padding:1.25rem 1.5rem;background:var(--surface);border-left:6px solid var(--bar)}
+.detail h3{margin-bottom:.25rem}
+.detail .when{color:var(--muted);margin:0 0 .6rem}
+.detail ul{margin:.5rem 0 0;padding-left:1.2rem}
+.detail a{font-weight:600}
+section.block{margin-top:5rem}
+.wp{display:grid;grid-template-columns:12rem 1fr;gap:1rem 2rem;padding:1.75rem 0;border-top:2px solid var(--ink)}
+.wp .meta{color:var(--muted);font-size:.95rem}
+.wp .meta b{display:block;color:var(--ink);font-size:1rem}
+.wp dl{display:grid;grid-template-columns:6rem 1fr;gap:.4rem 1rem;margin:1rem 0 0}
+.wp dt{color:var(--muted);font-weight:600}.wp dd{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.btn{padding:.55rem 1.1rem;background:var(--bar);color:var(--bar-ink);text-decoration:none;font-weight:600;border-radius:4px}
+.btn.alt{background:transparent;color:var(--bar);border:1.5px solid var(--bar)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+ul.plain{margin:.4rem 0 0;padding-left:1.2rem}ul.plain li+li{margin-top:.3rem}
+.role+.role{margin-top:1.5rem}.role .when{color:var(--muted);margin:.15rem 0 .4rem}
+footer{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--grid);color:var(--muted);font-size:.95rem}
+@media (max-width:44rem){.wp,.two{grid-template-columns:1fr}.wp dl{grid-template-columns:1fr;gap:0}.wp dd{margin-bottom:.6rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="status"><i></i>Status: available to start</p>
+<h1>Amjad<br>Anshasy</h1>
+<p class="lead">Computer Science graduate from the University of Sharjah, looking for IT Support, IT Operations and Project or Business Coordination roles in the UAE.</p>
+<ul class="contact">
+<li><a href="mailto:amjadaahed7@gmail.com">amjadaahed7@gmail.com</a></li>
+<li><a href="https://linkedin.com/in/amjad-anshasy">LinkedIn</a></li>
+<li><a href="https://github.com/Amjad-Anshasy">GitHub</a></li>
+<li>Ajman, UAE</li>
+</ul>
+</header>
+
+<section class="plan" aria-labelledby="plan-h">
+<h2 id="plan-h">My plan so far</h2>
+<p class="hint">I like to see work laid out on a timeline, so here is mine. Select any bar for details.</p>
+<div class="scroll"><div class="gantt" id="gantt"></div></div>
+<div class="detail" id="detail" aria-live="polite"></div>
+</section>
+
+<section class="block" id="projects" aria-labelledby="p-h">
+<h2 id="p-h">Projects</h2>
+
+<article class="wp">
+<div class="meta"><b>Delivered</b>Senior project<br>Jan to Dec 2025<br>Team of 3</div>
+<div>
+<h3>GUI for Robotic Path Planning</h3>
+<p>An interactive simulator that compares four path-planning algorithms (A*, Dijkstra, DFS and a Genetic Algorithm) on 2D maps. When obstacles appear, the planner recalculates the route live. It also simulates a group of agents guided to a target by a shepherd.</p>
+<dl>
+<dt>My role</dt><dd>Team lead. I wrote the full project report, developed the Genetic Algorithm and worked on parts of the shepherding logic.</dd>
+<dt>Tools</dt><dd>Python, Tkinter, NumPy, OpenCV. Python was outside my coursework, so I used AI tools to help write the code.</dd>
+<dt>Result</dt><dd>A working simulator and a final report comparing the algorithms by search behavior, path and execution time.</dd>
+</dl>
+<div class="links">
+<a class="btn" href="https://github.com/Amjad-Anshasy/GUI-for-Robotic-Path-Planning">View on GitHub</a>
+<a class="btn alt" href="https://github.com/Amjad-Anshasy/GUI-for-Robotic-Path-Planning/blob/main/Senior%20Project%20Final%20Report.docx">Final report</a>
+</div>
+</div>
+</article>
+
+<article class="wp">
+<div class="meta"><b>Delivered</b>Software Engineering course<br>Report dated Jan 2026<br>Team of 6</div>
+<div>
+<h3>Heritage Storytelling and Interactive Timeline Application</h3>
+<p>A team project to plan and build an application that presents heritage stories through an interactive timeline. The team delivered a working app and a two-phase project report.</p>
+</div>
+</article>
+</section>
+
+<section class="block two">
+<div id="experience">
+<h2>Experience</h2>
+<div class="role"><h3>IT Department Intern, Ajman Bank</h3><p class="when">June to July 2026, 212 hours</p>
+<ul class="plain"><li>Worked with the Service Desk team on service requests and incidents.</li><li>Configured laptops and PCs: Windows updates, domain joining, VPN, authentication and endpoint security.</li><li>Helped check and prepare data for reports.</li></ul></div>
+<div class="role"><h3>Member, ACM Club</h3><p class="when">October 2024 to present</p>
+<ul class="plain"><li>Helped organize workshops and events, and mentored peers in competitive programming.</li></ul></div>
+<div class="role"><h3>Student Guide, University of Sharjah</h3><p class="when">September 2023 to present</p>
+<ul class="plain"><li>Helped new students with course registration and campus guidance.</li></ul></div>
+</div>
+<div>
+<h2>Skills</h2>
+<ul class="plain">
+<li>Project coordination, requirements analysis, process documentation</li>
+<li>Data analysis, reporting and dashboards</li>
+<li>Windows device setup, service requests and incident handling</li>
+<li>Excel, Word, PowerPoint</li>
+<li>Arabic (native), English (proficient)</li>
+</ul>
+<h2 style="margin-top:2.5rem">Certificates</h2>
+<ul class="plain">
+<li>IBM SkillsBuild: Project Management Fundamentals</li>
+<li>IBM SkillsBuild: Data Fundamentals</li>
+<li>One Million Prompters Initiative, Dubai Future Foundation</li>
+</ul>
+</div>
+</section>
+
+<footer>Project descriptions are based on my own university work. Contact: <a href="mailto:amjadaahed7@gmail.com">amjadaahed7@gmail.com</a></footer>
+</main>
+
+<script>
+(function(){
+var START=[2022,9],TOTAL=55;
+function mi(y,m){return(y-START[0])*12+(m-START[1])}
+var items=[
+{l:"Degree",t:"Computer Science, University of Sharjah",s:[2022,9],e:[2026,12],k:"",h:"Computer Science, University of Sharjah",w:"Sep 2022 to Dec 2026",d:["College of Computing and Informatics.","Completed in December 2026."]},
+{l:"Student Guide",t:"Student Guide",s:[2023,9],e:[2026,12],k:"ongoing",h:"Student Guide, University of Sharjah",w:"Sep 2023 to present",d:["Helped new students with course registration and campus guidance."]},
+{l:"ACM Club",t:"ACM Club",s:[2024,10],e:[2026,12],k:"ongoing",h:"Member, ACM Club",w:"Oct 2024 to present",d:["Helped organize workshops and events.","Mentored peers in competitive programming."]},
+{l:"Senior project",t:"Senior project",s:[2025,1],e:[2025,12],k:"",h:"GUI for Robotic Path Planning",w:"Jan to Dec 2025, team of 3",d:["I led the team and wrote the full project report.","I developed the Genetic Algorithm and worked on parts of the shepherding logic."],a:"#projects"},
+{l:"Heritage app",t:"Heritage report",s:[2026,1],e:[2026,1],k:"mile",h:"Heritage Storytelling application",w:"Report dated January 2026, team of 6",d:["Delivered a working app and a two-phase project report for the Software Engineering course."],a:"#projects"},
+{l:"Internship",t:"Ajman Bank",s:[2026,6],e:[2026,7],k:"",h:"IT Department Intern, Ajman Bank",w:"Jun to Jul 2026, 212 hours",d:["Worked with the Service Desk team on service requests and incidents.","Configured laptops and PCs: Windows updates, domain joining, VPN, authentication, endpoint security.","Helped check and prepare data for reports."],a:"#experience"},
+{l:"Next step",t:"Open to work",s:[2026,12],e:[2027,3],k:"open",h:"Looking for my first role",w:"From December 2026",d:["IT Support, IT Operations, Project Coordination, Business Analysis or Reporting roles.","Email me at amjadaahed7@gmail.com."]}
+];
+var g=document.getElementById("gantt"),det=document.getElementById("detail");
+var h='<div class="axis"><div></div><div class="years">';
+for(var y=2023;y<=2027;y++){h+='<span style="left:'+(mi(y,1)/TOTAL*100)+'%">'+y+'</span>'}
+h+='</div></div>';
+items.forEach(function(it,i){
+var s=mi(it.s[0],it.s[1]),e=mi(it.e[0],it.e[1])+1;
+h+='<div class="row"><div class="lbl">'+it.l+'</div><div class="track"><button class="bar '+it.k+'" data-i="'+i+'" aria-pressed="false" style="left:'+(s/TOTAL*100)+'%;width:'+((e-s)/TOTAL*100)+'%" aria-label="'+it.h+', '+it.w+'">'+(it.k==="mile"?"":it.t)+'</button></div></div>';
+});
+h+='<div class="grid">';
+for(var y2=2023;y2<=2027;y2++){h+='<i style="left:'+(mi(y2,1)/TOTAL*100)+'%"></i>'}
+var n=new Date(),tm=(n.getFullYear()-START[0])*12+(n.getMonth()+1-START[1])+n.getDate()/31;
+if(tm>0&&tm<TOTAL){h+='<i class="today" style="left:'+(tm/TOTAL*100)+'%"><b>today</b></i>'}
+h+='</div>';
+g.innerHTML=h;
+function show(i){
+var it=items[i],x='<h3>'+it.h+'</h3><p class="when">'+it.w+'</p><ul>';
+it.d.forEach(function(t){x+='<li>'+t+'</li>'});
+x+='</ul>';
+if(it.a){x+='<p><a href="'+it.a+'">See the full entry</a></p>'}
+det.innerHTML=x;det.style.borderLeftColor=it.k==="open"?"var(--go)":"var(--bar)";
+g.querySelectorAll(".bar").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-i")==i?"true":"false")});
+}
+g.addEventListener("click",function(ev){var b=ev.target.closest(".bar");if(b){show(+b.getAttribute("data-i"))}});
+show(6);
+})();
+</script>
+</body>
+</html>
